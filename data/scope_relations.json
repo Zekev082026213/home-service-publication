@@ -1,0 +1,35 @@
+{
+  "fields": [
+    "id",
+    "kind",
+    "left",
+    "right"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "R1",
+      "kind": "partition",
+      "left": "E,W",
+      "right": "p23:all"
+    },
+    {
+      "id": "R2",
+      "kind": "partition",
+      "left": "E1,E2,W",
+      "right": "p24:all"
+    },
+    {
+      "id": "R3",
+      "kind": "intersects",
+      "left": "p23:E",
+      "right": "p24:E1,E2"
+    },
+    {
+      "id": "R4",
+      "kind": "structural_zero",
+      "left": "newstructural",
+      "right": ""
+    }
+  ]
+}

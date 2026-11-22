@@ -1,0 +1,371 @@
+{
+  "fields": [
+    "row_id",
+    "universe",
+    "person",
+    "area"
+  ],
+  "key": "row_id",
+  "rows": [
+    {
+      "row_id": "p23-1",
+      "universe": "p23",
+      "person": "P001",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-2",
+      "universe": "p23",
+      "person": "P002",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-3",
+      "universe": "p23",
+      "person": "P003",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-4",
+      "universe": "p23",
+      "person": "P004",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-5",
+      "universe": "p23",
+      "person": "P005",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-6",
+      "universe": "p23",
+      "person": "P006",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-7",
+      "universe": "p23",
+      "person": "P007",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-8",
+      "universe": "p23",
+      "person": "P008",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-9",
+      "universe": "p23",
+      "person": "P009",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-10",
+      "universe": "p23",
+      "person": "P010",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-11",
+      "universe": "p23",
+      "person": "P011",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-12",
+      "universe": "p23",
+      "person": "P012",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-13",
+      "universe": "p23",
+      "person": "P013",
+      "area": "E"
+    },
+    {
+      "row_id": "p23-14",
+      "universe": "p23",
+      "person": "P014",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-15",
+      "universe": "p23",
+      "person": "P015",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-16",
+      "universe": "p23",
+      "person": "P016",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-17",
+      "universe": "p23",
+      "person": "P017",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-18",
+      "universe": "p23",
+      "person": "P018",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-19",
+      "universe": "p23",
+      "person": "P019",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-20",
+      "universe": "p23",
+      "person": "P020",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-21",
+      "universe": "p23",
+      "person": "P021",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-22",
+      "universe": "p23",
+      "person": "P022",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-23",
+      "universe": "p23",
+      "person": "P023",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-24",
+      "universe": "p23",
+      "person": "P024",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-25",
+      "universe": "p23",
+      "person": "P025",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-26",
+      "universe": "p23",
+      "person": "P026",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-27",
+      "universe": "p23",
+      "person": "P027",
+      "area": "W"
+    },
+    {
+      "row_id": "p23-28",
+      "universe": "p23",
+      "person": "P028",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-1",
+      "universe": "p24",
+      "person": "P001",
+      "area": "E1"
+    },
+    {
+      "row_id": "p24-2",
+      "universe": "p24",
+      "person": "P002",
+      "area": "E1"
+    },
+    {
+      "row_id": "p24-3",
+      "universe": "p24",
+      "person": "P003",
+      "area": "E1"
+    },
+    {
+      "row_id": "p24-4",
+      "universe": "p24",
+      "person": "P004",
+      "area": "E1"
+    },
+    {
+      "row_id": "p24-5",
+      "universe": "p24",
+      "person": "P005",
+      "area": "E1"
+    },
+    {
+      "row_id": "p24-6",
+      "universe": "p24",
+      "person": "P006",
+      "area": "E1"
+    },
+    {
+      "row_id": "p24-7",
+      "universe": "p24",
+      "person": "P007",
+      "area": "E1"
+    },
+    {
+      "row_id": "p24-8",
+      "universe": "p24",
+      "person": "P008",
+      "area": "E1"
+    },
+    {
+      "row_id": "p24-9",
+      "universe": "p24",
+      "person": "P009",
+      "area": "E2"
+    },
+    {
+      "row_id": "p24-10",
+      "universe": "p24",
+      "person": "P010",
+      "area": "E2"
+    },
+    {
+      "row_id": "p24-11",
+      "universe": "p24",
+      "person": "P011",
+      "area": "E2"
+    },
+    {
+      "row_id": "p24-12",
+      "universe": "p24",
+      "person": "P012",
+      "area": "E2"
+    },
+    {
+      "row_id": "p24-13",
+      "universe": "p24",
+      "person": "P013",
+      "area": "E2"
+    },
+    {
+      "row_id": "p24-14",
+      "universe": "p24",
+      "person": "P014",
+      "area": "E2"
+    },
+    {
+      "row_id": "p24-15",
+      "universe": "p24",
+      "person": "P015",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-16",
+      "universe": "p24",
+      "person": "P016",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-17",
+      "universe": "p24",
+      "person": "P017",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-18",
+      "universe": "p24",
+      "person": "P018",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-19",
+      "universe": "p24",
+      "person": "P019",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-20",
+      "universe": "p24",
+      "person": "P020",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-21",
+      "universe": "p24",
+      "person": "P021",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-22",
+      "universe": "p24",
+      "person": "P022",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-23",
+      "universe": "p24",
+      "person": "P023",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-24",
+      "universe": "p24",
+      "person": "P024",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-25",
+      "universe": "p24",
+      "person": "P025",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-26",
+      "universe": "p24",
+      "person": "P026",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-27",
+      "universe": "p24",
+      "person": "P027",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-28",
+      "universe": "p24",
+      "person": "P028",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-29",
+      "universe": "p24",
+      "person": "P029",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-30",
+      "universe": "p24",
+      "person": "P030",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-31",
+      "universe": "p24",
+      "person": "P031",
+      "area": "W"
+    },
+    {
+      "row_id": "p24-32",
+      "universe": "p24",
+      "person": "P032",
+      "area": "W"
+    }
+  ]
+}

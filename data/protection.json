@@ -1,0 +1,25 @@
+{
+  "fields": [
+    "scope",
+    "possible_min"
+  ],
+  "key": "scope",
+  "rows": [
+    {
+      "scope": "oldprotected",
+      "possible_min": "3"
+    },
+    {
+      "scope": "overtknown",
+      "possible_min": "3"
+    },
+    {
+      "scope": "newprotected",
+      "possible_min": "3"
+    },
+    {
+      "scope": "newjoint",
+      "possible_min": "3"
+    }
+  ]
+}

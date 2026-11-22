@@ -1,0 +1,45 @@
+{
+  "fields": [
+    "id",
+    "scope",
+    "lower",
+    "upper",
+    "first_seen",
+    "state"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "PUB1",
+      "scope": "oldtotal",
+      "lower": "14",
+      "upper": "14",
+      "first_seen": "2025-10-20",
+      "state": "visible"
+    },
+    {
+      "id": "PUB2",
+      "scope": "oldwest",
+      "lower": "7",
+      "upper": "7",
+      "first_seen": "2025-10-21",
+      "state": "withdrawn"
+    },
+    {
+      "id": "PUB3",
+      "scope": "overtknown",
+      "lower": "4",
+      "upper": "4",
+      "first_seen": "2025-10-21",
+      "state": "visible"
+    },
+    {
+      "id": "PUB4",
+      "scope": "newcityjoint",
+      "lower": "2",
+      "upper": "8",
+      "first_seen": "2026-01-20",
+      "state": "visible"
+    }
+  ]
+}

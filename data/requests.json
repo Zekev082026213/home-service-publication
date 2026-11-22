@@ -1,0 +1,68 @@
+{
+  "fields": [
+    "id",
+    "request_group",
+    "scope",
+    "mode",
+    "at"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "Q1",
+      "request_group": "draft-a",
+      "scope": "newrestjoint",
+      "mode": "exact",
+      "at": "2026-01-22T09:30:00"
+    },
+    {
+      "id": "Q2",
+      "request_group": "draft-a",
+      "scope": "newnorth",
+      "mode": "exact",
+      "at": "2026-01-22T09:30:00"
+    },
+    {
+      "id": "Q3",
+      "request_group": "draft-b",
+      "scope": "newcityjoint",
+      "mode": "exact",
+      "at": "2026-01-22T09:31:00"
+    },
+    {
+      "id": "Q4",
+      "request_group": "draft-b",
+      "scope": "newtotal",
+      "mode": "exact",
+      "at": "2026-01-22T09:31:00"
+    },
+    {
+      "id": "Q5",
+      "request_group": "draft-c",
+      "scope": "overtknown",
+      "mode": "bounds",
+      "at": "2026-01-22T09:32:00"
+    },
+    {
+      "id": "Q6",
+      "request_group": "draft-c",
+      "scope": "newmeal",
+      "mode": "exact",
+      "at": "2026-01-22T09:32:00"
+    },
+    {
+      "id": "Q7",
+      "request_group": "draft-d",
+      "scope": "newstructural",
+      "mode": "exact",
+      "at": "2026-01-23T11:03:00"
+    },
+    {
+      "id": "Q8",
+      "request_group": "draft-d",
+      "scope": "newwest",
+      "mode": "exact",
+      "at": "2026-01-23T11:03:00"
+    }
+  ]
+}

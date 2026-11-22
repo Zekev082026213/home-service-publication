@@ -1,0 +1,539 @@
+{
+  "fields": [
+    "row_id",
+    "universe",
+    "person",
+    "kind"
+  ],
+  "key": "row_id",
+  "rows": [
+    {
+      "row_id": "p23-1-visit",
+      "universe": "p23",
+      "person": "P001",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-1-meal",
+      "universe": "p23",
+      "person": "P001",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-2-visit",
+      "universe": "p23",
+      "person": "P002",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-3-meal",
+      "universe": "p23",
+      "person": "P003",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-4-meal",
+      "universe": "p23",
+      "person": "P004",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-4-bath",
+      "universe": "p23",
+      "person": "P004",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p23-5-visit",
+      "universe": "p23",
+      "person": "P005",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-5-bath",
+      "universe": "p23",
+      "person": "P005",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p23-6-visit",
+      "universe": "p23",
+      "person": "P006",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-6-meal",
+      "universe": "p23",
+      "person": "P006",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-7-meal",
+      "universe": "p23",
+      "person": "P007",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-9-visit",
+      "universe": "p23",
+      "person": "P009",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-9-meal",
+      "universe": "p23",
+      "person": "P009",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-10-visit",
+      "universe": "p23",
+      "person": "P010",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-10-meal",
+      "universe": "p23",
+      "person": "P010",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-11-bath",
+      "universe": "p23",
+      "person": "P011",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p23-12-meal",
+      "universe": "p23",
+      "person": "P012",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-12-bath",
+      "universe": "p23",
+      "person": "P012",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p23-13-visit",
+      "universe": "p23",
+      "person": "P013",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-13-meal",
+      "universe": "p23",
+      "person": "P013",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-14-visit",
+      "universe": "p23",
+      "person": "P014",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-15-meal",
+      "universe": "p23",
+      "person": "P015",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-16-meal",
+      "universe": "p23",
+      "person": "P016",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-17-visit",
+      "universe": "p23",
+      "person": "P017",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-18-visit",
+      "universe": "p23",
+      "person": "P018",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-18-meal",
+      "universe": "p23",
+      "person": "P018",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-18-bath",
+      "universe": "p23",
+      "person": "P018",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p23-19-meal",
+      "universe": "p23",
+      "person": "P019",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-19-bath",
+      "universe": "p23",
+      "person": "P019",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p23-21-visit",
+      "universe": "p23",
+      "person": "P021",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-21-meal",
+      "universe": "p23",
+      "person": "P021",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-22-visit",
+      "universe": "p23",
+      "person": "P022",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-22-meal",
+      "universe": "p23",
+      "person": "P022",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-24-meal",
+      "universe": "p23",
+      "person": "P024",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-25-visit",
+      "universe": "p23",
+      "person": "P025",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-25-meal",
+      "universe": "p23",
+      "person": "P025",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-25-bath",
+      "universe": "p23",
+      "person": "P025",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p23-26-visit",
+      "universe": "p23",
+      "person": "P026",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p23-26-bath",
+      "universe": "p23",
+      "person": "P026",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p23-27-meal",
+      "universe": "p23",
+      "person": "P027",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p23-28-meal",
+      "universe": "p23",
+      "person": "P028",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-1-visit",
+      "universe": "p24",
+      "person": "P001",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-2-meal",
+      "universe": "p24",
+      "person": "P002",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-3-meal",
+      "universe": "p24",
+      "person": "P003",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-3-bath",
+      "universe": "p24",
+      "person": "P003",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p24-4-visit",
+      "universe": "p24",
+      "person": "P004",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-4-bath",
+      "universe": "p24",
+      "person": "P004",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p24-5-visit",
+      "universe": "p24",
+      "person": "P005",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-5-meal",
+      "universe": "p24",
+      "person": "P005",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-6-meal",
+      "universe": "p24",
+      "person": "P006",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-8-visit",
+      "universe": "p24",
+      "person": "P008",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-8-meal",
+      "universe": "p24",
+      "person": "P008",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-9-visit",
+      "universe": "p24",
+      "person": "P009",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-9-meal",
+      "universe": "p24",
+      "person": "P009",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-10-bath",
+      "universe": "p24",
+      "person": "P010",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p24-11-meal",
+      "universe": "p24",
+      "person": "P011",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-11-bath",
+      "universe": "p24",
+      "person": "P011",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p24-12-visit",
+      "universe": "p24",
+      "person": "P012",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-12-meal",
+      "universe": "p24",
+      "person": "P012",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-13-visit",
+      "universe": "p24",
+      "person": "P013",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-14-meal",
+      "universe": "p24",
+      "person": "P014",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-15-meal",
+      "universe": "p24",
+      "person": "P015",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-16-visit",
+      "universe": "p24",
+      "person": "P016",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-17-visit",
+      "universe": "p24",
+      "person": "P017",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-17-meal",
+      "universe": "p24",
+      "person": "P017",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-17-bath",
+      "universe": "p24",
+      "person": "P017",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p24-18-meal",
+      "universe": "p24",
+      "person": "P018",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-18-bath",
+      "universe": "p24",
+      "person": "P018",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p24-20-visit",
+      "universe": "p24",
+      "person": "P020",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-20-meal",
+      "universe": "p24",
+      "person": "P020",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-21-visit",
+      "universe": "p24",
+      "person": "P021",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-21-meal",
+      "universe": "p24",
+      "person": "P021",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-23-meal",
+      "universe": "p24",
+      "person": "P023",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-24-visit",
+      "universe": "p24",
+      "person": "P024",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-24-meal",
+      "universe": "p24",
+      "person": "P024",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-24-bath",
+      "universe": "p24",
+      "person": "P024",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p24-25-visit",
+      "universe": "p24",
+      "person": "P025",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-25-bath",
+      "universe": "p24",
+      "person": "P025",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p24-26-meal",
+      "universe": "p24",
+      "person": "P026",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-27-meal",
+      "universe": "p24",
+      "person": "P027",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-28-visit",
+      "universe": "p24",
+      "person": "P028",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-29-visit",
+      "universe": "p24",
+      "person": "P029",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-29-meal",
+      "universe": "p24",
+      "person": "P029",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-30-meal",
+      "universe": "p24",
+      "person": "P030",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-31-bath",
+      "universe": "p24",
+      "person": "P031",
+      "kind": "bath"
+    },
+    {
+      "row_id": "p24-32-visit",
+      "universe": "p24",
+      "person": "P032",
+      "kind": "visit"
+    },
+    {
+      "row_id": "p24-32-meal",
+      "universe": "p24",
+      "person": "P032",
+      "kind": "meal"
+    },
+    {
+      "row_id": "p24-32-bath",
+      "universe": "p24",
+      "person": "P032",
+      "kind": "bath"
+    }
+  ]
+}

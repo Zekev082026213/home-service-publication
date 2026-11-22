@@ -1,0 +1,101 @@
+{
+  "fields": [
+    "id",
+    "universe",
+    "area",
+    "service"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "oldtotal",
+      "universe": "p23",
+      "area": "all",
+      "service": "visit"
+    },
+    {
+      "id": "oldwest",
+      "universe": "p23",
+      "area": "W",
+      "service": "visit"
+    },
+    {
+      "id": "oldcore",
+      "universe": "p23",
+      "area": "E",
+      "service": "visit"
+    },
+    {
+      "id": "oldprotected",
+      "universe": "p23",
+      "area": "E",
+      "service": "bath&visit"
+    },
+    {
+      "id": "overtknown",
+      "universe": "p23",
+      "area": "W",
+      "service": "bath"
+    },
+    {
+      "id": "newtotal",
+      "universe": "p24",
+      "area": "all",
+      "service": "visit"
+    },
+    {
+      "id": "newwest",
+      "universe": "p24",
+      "area": "W",
+      "service": "visit"
+    },
+    {
+      "id": "newnorth",
+      "universe": "p24",
+      "area": "E1",
+      "service": "visit"
+    },
+    {
+      "id": "newprotected",
+      "universe": "p24",
+      "area": "E1",
+      "service": "bath&visit"
+    },
+    {
+      "id": "newjoint",
+      "universe": "p24",
+      "area": "E1,E2",
+      "service": "bath&visit"
+    },
+    {
+      "id": "newcityjoint",
+      "universe": "p24",
+      "area": "all",
+      "service": "bath&visit"
+    },
+    {
+      "id": "newrestjoint",
+      "universe": "p24",
+      "area": "E2,W",
+      "service": "bath&visit"
+    },
+    {
+      "id": "newmix",
+      "universe": "p24",
+      "area": "E1",
+      "service": "bath,visit"
+    },
+    {
+      "id": "newmeal",
+      "universe": "p24",
+      "area": "W",
+      "service": "meal"
+    },
+    {
+      "id": "newstructural",
+      "universe": "p24",
+      "area": "E2",
+      "service": "respite"
+    }
+  ]
+}
